@@ -1,6 +1,5 @@
-# 👋 ¡Hola! Soy Edwin García
-
-### 🚀 Aprendiz de Análisis y Desarrollo de Software (ADSO) · SENA
+ 
+## 🚀 Aprendiz de Análisis y Desarrollo de Software (ADSO) · SENA
 
 ![SENA](https://img.shields.io/badge/SENA-ADSO-39A900?style=for-the-badge)
 ![Estado](https://img.shields.io/badge/Estado-Aprendiendo-0078D4?style=for-the-badge)
